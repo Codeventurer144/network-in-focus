@@ -1,0 +1,38 @@
+{
+  "connections": 2362,
+  "companies": 1856,
+  "seniority": {
+    "Owner": 334,
+    "Director": 106,
+    "CxO": 256,
+    "Partner": 5,
+    "Unknown": 556,
+    "Entry-level": 664,
+    "Manager": 163,
+    "Training": 170,
+    "Senior": 102,
+    "Unpaid": 3,
+    "VP": 3
+  },
+  "functions": {
+    "Business Leadership": 512,
+    "People & Talent": 83,
+    "Other Functions": 545,
+    "Marketing & Creative": 123,
+    "Sales & Growth": 82,
+    "Technology": 116,
+    "Health & Legal": 22,
+    "Finance": 83,
+    "Engineering": 100,
+    "Data & Analytics": 261,
+    "Unknown": 293,
+    "Education & Research": 43,
+    "Operations": 99
+  },
+  "geography": {
+    "Unknown": 1893,
+    "Estimated": 322,
+    "Reported": 147
+  },
+  "countries": 55
+}

@@ -1,0 +1,10 @@
+.private/
+node_modules/
+__pycache__/
+exports/*.png
+exports/*.pdf
+!exports/My-Professional-Network.pdf
+exports/*.mp4
+exports/*.webm
+*.zip
+.DS_Store

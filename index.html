@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>My Professional Network</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="vendor/d3.v7.min.js"></script>
+  <script defer src="data/world.js"></script>
+  <script defer src="data/network.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main id="report" aria-label="Professional network dashboard">
+    <header class="report-header">
+      <div class="heading"><span class="header-rule"></span><div><div class="eyebrow">NETWORK ANALYTICS</div><h1>My Professional Network</h1></div><span id="page-label">Overview</span></div>
+      <div class="report-tools"><span class="asof">EXPORT THROUGH <b>29 NOV 2026</b></span><button id="reset" title="Clear all filters">Reset</button><button id="fullscreen" title="Full screen report">Full screen</button><button id="print" title="Save current page as a landscape PDF">Export PDF</button></div>
+    </header>
+    <section id="filters" aria-label="Report filters">
+      <label>Period<select id="year" aria-label="Period"></select></label>
+      <label>Geography<select id="country" aria-label="Geography"></select></label>
+      <label>Seniority<select id="seniority" aria-label="Seniority"></select></label>
+      <label>Function<select id="function" aria-label="Function"></select></label>
+      <label>Company<select id="company" aria-label="Company"></select></label>
+      <label>Location evidence<select id="evidence" aria-label="Location evidence"><option value="All">Reported + estimated</option><option value="Reported">Reported only</option><option value="Estimated">Estimated only</option><option value="Unknown">Unknown only</option></select></label>
+    </section>
+    <section id="kpis" aria-label="Network metrics"></section>
+    <section id="content" aria-label="Charts"></section>
+    <nav id="tabs" aria-label="Report pages"></nav>
+    <footer><span id="footnote"></span><span id="page-number"></span></footer>
+  </main>
+  <div id="tooltip" role="tooltip"></div>
+  <script>if(location.protocol==='file:'){document.documentElement.dataset.local='true';}</script>
+</body></html>
